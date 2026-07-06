@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Royal Gym - Chengalpattu",
+    "slug": "royal-gym-chengalpattu",
+    "owner": "nareshkumar2121",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/royalgym-logo.jpg",
+    "splash": {
+      "image": "./assets/royalgym-logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.royalgym.chengalpattu",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/royalgym-logo.jpg",
+        "backgroundColor": "#0A0A0A"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
